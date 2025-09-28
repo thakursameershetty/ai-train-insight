@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Railway Traffic Control System Design System
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Base colors - Dark control room theme */
+    --background: 220 13% 9%;
+    --foreground: 220 15% 95%;
+
+    --card: 220 13% 11%;
+    --card-foreground: 220 15% 95%;
+
+    --popover: 220 13% 11%;
+    --popover-foreground: 220 15% 95%;
+
+    /* Railway control colors */
+    --primary: 214 84% 56%;
+    --primary-foreground: 220 15% 95%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 220 15% 85%;
+
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 9% 65%;
+
+    --accent: 214 84% 56%;
+    --accent-foreground: 220 15% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 15% 95%;
+
+    --border: 220 13% 18%;
+    --input: 220 13% 15%;
+    --ring: 214 84% 56%;
+
+    --radius: 0.75rem;
+
+    /* Railway-specific status colors */
+    --operational: 142 71% 45%;
+    --operational-foreground: 220 15% 95%;
+    
+    --warning: 43 96% 56%;
+    --warning-foreground: 220 30% 10%;
+    
+    --critical: 0 84% 60%;
+    --critical-foreground: 220 15% 95%;
+    
+    --neutral: 220 9% 65%;
+    --neutral-foreground: 220 15% 95%;
+
+    /* Control room specific colors */
+    --control-panel: 220 13% 13%;
+    --control-panel-foreground: 220 15% 90%;
+    
+    --status-panel: 220 13% 16%;
+    --status-active: 142 71% 45%;
+    --status-inactive: 220 9% 45%;
+    
+    /* Gradients */
+    --gradient-control: linear-gradient(135deg, hsl(var(--primary) / 0.1), hsl(var(--accent) / 0.05));
+    --gradient-status: linear-gradient(90deg, hsl(var(--operational) / 0.2), hsl(var(--primary) / 0.1));
+    --gradient-alert: linear-gradient(135deg, hsl(var(--warning) / 0.15), hsl(var(--critical) / 0.1));
+
+    /* Shadows and effects */
+    --shadow-control: 0 8px 32px hsl(var(--primary) / 0.1);
+    --shadow-status: 0 4px 16px hsl(var(--operational) / 0.2);
+    --shadow-alert: 0 4px 16px hsl(var(--warning) / 0.3);
+    
+    /* Animations */
+    --transition-control: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-status: all 0.2s ease-out;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    /* Sidebar variables for control room */
+    --sidebar-background: 220 13% 11%;
+    --sidebar-foreground: 220 15% 90%;
+    --sidebar-primary: 214 84% 56%;
+    --sidebar-primary-foreground: 220 15% 95%;
+    --sidebar-accent: 220 13% 16%;
+    --sidebar-accent-foreground: 220 15% 85%;
+    --sidebar-border: 220 13% 18%;
+    --sidebar-ring: 214 84% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
